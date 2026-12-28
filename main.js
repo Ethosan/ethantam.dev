@@ -589,7 +589,7 @@
     hire: () => COMMANDS.contact(),
     about: () => "Ethan Tam, Singapore.\nDoing National Service now, Economics at Cambridge from 2027.\nI build small tools that make markets legible.",
     projects: () => [
-      `Floe        futures trade journal: R multiples, what mistakes cost    ${a(LINKS.floe, "demo")} ${a("https://gitlab.com/eatentam/futuretracker", "src")}`,
+      `Floe        prop firm account tracker and trade journal    ${a(LINKS.floe, "demo")} ${a("https://gitlab.com/eatentam/futuretracker", "src")}`,
       `20bucks     personal finance PWA: splits, PayLater, P&L, AI review   ${a(LINKS["20bucks"], "app")} ${a("https://gitlab.com/eatentam/moneytracker", "src")}`,
       `Markets     macro dashboard: risk, regime, absorption, recession     ${a(LINKS.markets, "app")}`,
       `The List    ratings, leaderboard, auto want list, Telegram bot       ${a(LINKS.list, "app")}`,
