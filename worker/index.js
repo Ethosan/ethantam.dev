@@ -582,7 +582,7 @@ function stats(request, env) {
 // ---------- the projects' status: is each app up, and when was it last worked on ----------
 
 const PROJECTS = { // GitLab repo under eatentam -> the live app
-  futuretracker: "https://floe.ethantam.dev/", // Floe; the GitLab repo is still named futuretracker
+  futuretracker: "https://floejournal.com/", // Floe; the GitLab repo is still named futuretracker
   moneytracker: "https://20bucks.ethantam.dev/",
   eqmarkets: "https://markets.ethantam.dev/",
   thelist: "https://list.ethantam.dev/",

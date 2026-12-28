@@ -551,7 +551,7 @@
     "20bucks": "https://20bucks.ethantam.dev",
     list: "https://list.ethantam.dev",
     markets: "https://markets.ethantam.dev",
-    floe: "https://floe.ethantam.dev/?demo",
+    floe: "https://floejournal.com/?demo",
     oracular: "https://getoracular.com",
     resume: "/resume",
   };
