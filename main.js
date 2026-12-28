@@ -551,7 +551,7 @@
     "20bucks": "https://20bucks.ethantam.dev",
     list: "https://list.ethantam.dev",
     markets: "https://markets.ethantam.dev",
-    journal: "https://futuretracker.ethantam.dev/?demo",
+    floe: "https://floe.ethantam.dev/?demo",
     oracular: "https://getoracular.com",
     resume: "/resume",
   };
@@ -578,7 +578,7 @@
       "cv          print my one-page CV (or: open resume)",
       "contact     how to reach me",
       "qr          a QR code to this site, full screen",
-      "open &lt;x&gt;    open gitlab | linkedin | 20bucks | list | markets | journal | oracular | resume",
+      "open &lt;x&gt;    open gitlab | linkedin | 20bucks | list | markets | floe | oracular | resume",
       "tulip       a cautionary tale",
       "clear       clear the screen",
       "exit        close (or press esc)",
@@ -589,7 +589,7 @@
     hire: () => COMMANDS.contact(),
     about: () => "Ethan Tam, Singapore.\nDoing National Service now, Economics at Cambridge from 2027.\nI build small tools that make markets legible.",
     projects: () => [
-      `Journal     futures trade journal: R multiples, what mistakes cost    ${a(LINKS.journal, "demo")} ${a("https://gitlab.com/eatentam/futuretracker", "src")}`,
+      `Floe        futures trade journal: R multiples, what mistakes cost    ${a(LINKS.floe, "demo")} ${a("https://gitlab.com/eatentam/futuretracker", "src")}`,
       `20bucks     personal finance PWA: splits, PayLater, P&L, AI review   ${a(LINKS["20bucks"], "app")} ${a("https://gitlab.com/eatentam/moneytracker", "src")}`,
       `Markets     macro dashboard: risk, regime, absorption, recession     ${a(LINKS.markets, "app")}`,
       `The List    ratings, leaderboard, auto want list, Telegram bot       ${a(LINKS.list, "app")}`,
